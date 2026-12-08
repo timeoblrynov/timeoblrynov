@@ -3,11 +3,10 @@
 # 👋 Hi, I'm Tim
 
 French Cybersecurity Student at Nantes Ynov Campus<br>
-Co-Founder of FlagCore<br>
 
 👉​ [MY WEBSITE](https://www.timeobaffreauleroux.pro/)
 
-Cybersecurity | Development & Scripting | AI & Automatisation <br>
+System and network administration | Cybersecurity | Development | AI & Automatisation <br>
 
 Offensive Security - OSINT - Forensic
 
